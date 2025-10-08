@@ -10,7 +10,7 @@ android:orientation="vertical">
         android:id="@+id/button"
         android:layout_width="match_parent"
         android:layout_height="70dp"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="0dp"
         android:includeFontPadding="true"
         android:text="toast"
         android:backgroundTint="#391E10"
@@ -30,11 +30,12 @@ android:orientation="vertical">
         app:autoSizeTextType="none" />
 
     <Button
-    android:id="@+id/button2"
-    android:layout_width="match_parent"
-    android:layout_height="70dp"
-    android:text="coast" android:backgroundTint="#391E10"
-    android:textColorLink="#673AB7"
-    app:cornerRadius="0dp" />
+        android:id="@+id/button2"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="coast"
+        android:backgroundTint="#391E10"
+        android:textColorLink="#673AB7"
+        app:cornerRadius="0dp" />
 </LinearLayout>
 
